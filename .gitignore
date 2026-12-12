@@ -1,36 +1,27 @@
-HELP.md
+# Maven / Java / Spring Boot
 target/
 .mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+HELP.md
+.env
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# Flutter / Dart / Gradle
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+flutter-app/build/
+flutter-app/.android/
+flutter-app/android/.gradle/
+flutter-app/android/local.properties
+*.apk
+*.aab
 
-### IntelliJ IDEA ###
-.idea
-*.iws
+# IDEs
+.idea/
 *.iml
+*.iws
 *.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
 .vscode/
-
-src/main/resources/application.properties
-src/main/java/com/lawyerapp/PasswordHashGenerator.java
+.classpath
+.project
+.settings/

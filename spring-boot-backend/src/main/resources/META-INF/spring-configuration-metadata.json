@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "name": "app.jwt",
+      "type": "com.lawyerapp.config.JwtProperties",
+      "sourceType": "com.lawyerapp.config.JwtProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.jwt.secret",
+      "type": "java.lang.String",
+      "description": "HMAC-SHA256 signing secret key (minimum 32 characters).",
+      "sourceType": "com.lawyerapp.config.JwtProperties"
+    },
+    {
+      "name": "app.jwt.expiration-ms",
+      "type": "java.lang.Long",
+      "description": "JWT token expiration duration in milliseconds.",
+      "sourceType": "com.lawyerapp.config.JwtProperties",
+      "defaultValue": 604800000
+    }
+  ]
+}
